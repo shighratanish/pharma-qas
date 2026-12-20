@@ -1,0 +1,11 @@
+Image File,Defect Type,Severity,Packaging Type
+capsule_001.jpg,Cracked Capsule,High,Blister Pack
+capsule_002.jpg,Normal,None,Blister Pack
+capsule_003.jpg,Wrong Color,Medium,Blister Pack
+tablet_001.jpg,Broken Tablet,High,Bottle
+tablet_002.jpg,Normal,None,Bottle
+tablet_003.jpg,Deformed Shape,Medium,Bottle
+blister_001.jpg,Packaging Damage,High,Blister Pack
+blister_002.jpg,Normal,None,Blister Pack
+bottle_001.jpg,Contamination Indicator,High,Bottle
+bottle_002.jpg,Normal,None,Bottle
