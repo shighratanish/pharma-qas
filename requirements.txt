@@ -3,6 +3,8 @@
 torch==2.8.0+cpu; platform_system == "Linux"
 torch==2.8.0; platform_system != "Linux"
 numpy==1.26.4
+# Streamlit tables use PyArrow. Keep its wheel compatible with NumPy 1.26.
+pyarrow==21.0.0
 faiss-cpu==1.8.0.post1
 transformers==4.57.6
 sentence-transformers==5.1.2
